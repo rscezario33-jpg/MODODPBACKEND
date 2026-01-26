@@ -1,13 +1,13 @@
 // src/inssCalculator.js
 
 // Tabela de contribuição ao INSS 2025 (salário de contribuição)
-// Período 01/01/2025 a 31/12/2025
+// Período 01/01/2026 a 31/12/2026
 // Alíquotas progressivas por faixa
 const TABELA_INSS_2025 = [
-  { teto: 1518.0, aliquota: 0.075 },
-  { teto: 2793.88, aliquota: 0.09 },
-  { teto: 4190.83, aliquota: 0.12 },
-  { teto: 8157.41, aliquota: 0.14 },
+  { teto: 1621.0, aliquota: 0.075 },
+  { teto: 2902.84, aliquota: 0.09 },
+  { teto: 4354.27, aliquota: 0.12 },
+  { teto: 8475.55, aliquota: 0.14 },
 ];
 
 /**
@@ -42,6 +42,7 @@ function calcularINSSProgressivo(salario) {
 }
 
 module.exports = {
-  TABELA_INSS_2025,
+  TABELA_INSS_2026,
   calcularINSSProgressivo,
 };
+
