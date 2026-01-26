@@ -42,7 +42,6 @@ function calcularINSSProgressivo(salario) {
 }
 
 module.exports = {
-  TABELA_INSS_2026,
+  TABELA_INSS_2025,
   calcularINSSProgressivo,
 };
-
